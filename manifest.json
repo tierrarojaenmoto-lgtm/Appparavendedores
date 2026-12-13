@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "GP Vendedores",
+  "short_name": "GP Vendedores",
+  "description": "Catálogo, pedidos y recibos de GP Distribuciones. Funciona sin señal.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F2F28",
+  "theme_color": "#0F2F28",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
